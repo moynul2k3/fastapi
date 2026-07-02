@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from fastapi import FastAPI
 from config import close_db, init_db
 from fastapi.middleware.cors import CORSMiddleware
